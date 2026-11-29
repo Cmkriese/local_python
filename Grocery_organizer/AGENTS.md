@@ -15,8 +15,9 @@ defined there.
 
 ## Project Status
 
-The starter files and folder structure are in place. Grocery Organizer
-requirements and app behavior have not yet been defined.
+The starter files and folder structure are in place. The app's purpose is to
+turn a weekly meal plan into a combined grocery list; detailed behavior is
+still being defined.
 
 ## Working Rules
 
@@ -30,4 +31,6 @@ requirements and app behavior have not yet been defined.
 
 ## Change Log
 
+- 2026-11-29: Defined the app purpose as generating a combined grocery list
+  from weekly meals.
 - 2026-11-26: Added the standard project starter files and numbered folders.

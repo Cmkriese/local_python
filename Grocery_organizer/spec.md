@@ -2,8 +2,8 @@
 
 ## Purpose
 
-Define a project for organizing grocery-related information. The specific
-user workflow and app behavior have not yet been agreed.
+Let users enter the meals they want to eat during the week, then generate a
+combined list of the ingredients and other items they need to buy.
 
 ## Users
 
